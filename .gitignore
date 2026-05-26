@@ -1,1 +1,4 @@
 .env
+downloades/*
+vector_db/*
+test.py
